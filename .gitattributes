@@ -1,0 +1,3 @@
+# ServiceNow validates generated files against checksum.txt.
+# Keep line endings as LF on every platform so the checksum stays valid.
+* text=auto eol=lf
